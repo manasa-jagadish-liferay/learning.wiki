@@ -3,7 +3,7 @@ MOST COMMON CSS PROPERTY CATEGORIES
 ===============================
 
 1) LAYOUT & POSITIONING
-------------------------
+
 display
 position
 top
@@ -16,6 +16,7 @@ clear
 overflow
 
 Flexbox:
+
 display: flex
 flex-direction
 flex-wrap
@@ -39,10 +40,9 @@ gap
 place-items
 place-content
 
--------------------------------
 
 2) BOX MODEL
-------------------------
+
 width
 height
 min-width
@@ -60,10 +60,10 @@ border-color
 border-radius
 box-sizing
 
--------------------------------
+
 
 3) TYPOGRAPHY
-------------------------
+
 font-family
 font-size
 font-weight
@@ -79,10 +79,10 @@ text-indent
 white-space
 vertical-align
 
--------------------------------
+
 
 4) BACKGROUND & VISUALS
-------------------------
+
 background
 background-color
 background-image
@@ -96,10 +96,10 @@ box-shadow
 text-shadow
 filter
 
--------------------------------
+
 
 5) TRANSFORMS & TRANSITIONS
-------------------------
+
 transform
 transform-origin
 transition
@@ -108,10 +108,10 @@ transition-duration
 transition-timing-function
 transition-delay
 
--------------------------------
+
 
 6) ANIMATION
-------------------------
+
 animation
 animation-name
 animation-duration
@@ -122,10 +122,10 @@ animation-direction
 animation-fill-mode
 animation-play-state
 
--------------------------------
+
 
 7) INTERACTION & UI
-------------------------
+
 cursor
 pointer-events
 outline
@@ -135,10 +135,9 @@ resize
 caret-color
 accent-color
 
--------------------------------
 
 8) VISIBILITY & DISPLAY CONTROL
-------------------------
+
 display
 visibility
 overflow
@@ -146,10 +145,9 @@ overflow-x
 overflow-y
 clip-path
 
--------------------------------
 
 9) MODERN RESPONSIVE & STRUCTURE
-------------------------
+
 aspect-ratio
 object-fit
 object-position
@@ -159,17 +157,17 @@ scroll-behavior
 scroll-margin
 scroll-padding
 
--------------------------------
+
 
 10) CSS VARIABLES
-------------------------
+
 --custom-property
 var()
 
--------------------------------
+
 
 11) ACCESSIBILITY-RELATED
-------------------------
+
 focus (pseudo-class)
 focus-visible
 focus-within
