@@ -1,6 +1,6 @@
-===============================
+
 MOST COMMON CSS PROPERTY CATEGORIES
-===============================
+
 
 1) LAYOUT & POSITIONING
 
